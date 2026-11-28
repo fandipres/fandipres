@@ -7,9 +7,13 @@ on:
       - 'README.md'
       - 'CLAUDE.md'
       - '.claude/**'
+  # Manual run from the Actions tab (needed once right after switching Pages to "GitHub Actions").
+  workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 # One build at a time, so two quick pushes cannot race each other when pushing generated files.
 concurrency:
@@ -20,6 +24,9 @@ jobs:
   prerender:
     if: "!contains(github.event.head_commit.message, '[skip ci]')"
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -57,3 +64,23 @@ jobs:
           done
           echo "Could not push generated content after 3 attempts." >&2
           exit 1
+
+      # Publish only the website files. Build tooling, package files and the README stay in the
+      # repo but are no longer served on fandipres.my.id (Pages source must be "GitHub Actions").
+      - name: Collect site files
+        run: |
+          mkdir _site
+          git ls-files -z \
+            | grep -zvE '^(\.github/|\.gitignore$|README\.md$|build/|package(-lock)?\.json$|tailwind\.config\.js$)' \
+            | xargs -0 cp --parents -t _site
+          test -f _site/index.html && test -f _site/CNAME && test -d _site/en
+          ! test -e _site/package.json
+
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4
