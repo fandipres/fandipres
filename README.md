@@ -1,6 +1,6 @@
 # Hi, I'm Fandi Presly Simamora 👋
 
-Dreaming. Thinking. Doing. I'm an educator, a blogger, and a lifelong learner who believes that every great journey begins with a vision, shaped by reflection, realized through action, and turned into impact. I'm passionate about transforming ideas into reality whether through teaching, writing, or collaboration. Always exploring, always evolving, all the -ing things.
+Dreaming. Thinking. Doing. I teach Informatics at Universitas Mikroskil, where I also do research and community service. I like turning ideas into things people can actually use, whether in a paper, a classroom, or a community project. Always exploring, always evolving, all the -ing things.
 
 🎓 Lecturer in Informatics Engineering at Universitas Mikroskil\
 🌐 [fandipres.my.id](https://fandipres.my.id): education, publications, research, teaching, and a running list of side projects\
