@@ -14,7 +14,7 @@ const projects = [
         title: "GroupTab",
         description: {
             short: { id: "Ekstensi Chrome untuk menyimpan tab yang terbuka sebagai group dan membukanya lagi kapan saja.", en: "A Chrome extension that saves your open tabs as a group and reopens them anytime." },
-            long: { id: "GroupTab menyimpan semua tab yang terbuka, atau hanya tab yang dipilih, sebagai satu group di bookmark Chrome, lalu membukanya kembali sebagai tab group dengan sekali klik. Group bisa ditambah, ditimpa, diganti nama, dicari, dan dihapus langsung dari popup.", en: "GroupTab saves all your open tabs, or just the ones you select, as one group in your Chrome bookmarks and reopens it as a tab group in one click. You can add to, replace, rename, search, and delete groups right from the popup." }
+            long: { id: "GroupTab menyimpan semua tab yang terbuka, atau hanya tab yang dipilih, sebagai satu group di bookmark Chrome, lalu membukanya kembali dengan sekali klik sebagai tab biasa, tanpa tab group bawaan Chrome. Group bisa ditambah, ditimpa, diganti nama, dicari, dan dihapus langsung dari popup.", en: "GroupTab saves all your open tabs, or just the ones you select, as one group in your Chrome bookmarks and reopens it in one click as regular tabs, without Chrome's built-in tab groups. You can add to, replace, rename, search, and delete groups right from the popup." }
         },
         links: [{ url: "https://github.com/fandipres/grouptab", label: "GitHub" }],
         image: "/assets/img/projects/grouptab.webp",
