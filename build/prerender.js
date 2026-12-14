@@ -120,7 +120,8 @@ const ACADEMIC_PROFILE_LINKS = [
     'https://www.researchgate.net/profile/Fandi-Simamora',
     'https://scholar.google.com/citations?user=TwIuVJYAAAAJ',
     'https://sinta.kemdiktisaintek.go.id/authors/profile/6857557',
-    'https://ieeexplore.ieee.org/author/980787798443241'
+    'https://ieeexplore.ieee.org/author/980787798443241',
+    'https://www.scopus.com/authid/detail.uri?authorId=61096897700'
 ];
 
 const LOCAL_ICONS = [
@@ -139,6 +140,15 @@ function ensureIeeeBadge($) {
     if (!orcid.length) return;
     $(`a.bg-gray-800[href="${IEEE_PROFILE_URL}"]`).remove();
     orcid.before(`<a href="${IEEE_PROFILE_URL}" target="_blank" rel="noopener" class="bg-gray-800 border border-gray-700 rounded px-3 py-1.5 text-sky-400 hover:text-white hover:bg-sky-600 hover:border-sky-500 transition-all flex items-center gap-2"><img src="/assets/img/icons/ieee.svg" class="w-3.5 h-3.5 opacity-80" alt="IEEE" width="14" height="14"><span>IEEE</span></a>`);
+}
+
+// Scopus sits between Scholar and SINTA.
+const SCOPUS_PROFILE_URL = 'https://www.scopus.com/authid/detail.uri?authorId=61096897700';
+function ensureScopusBadge($) {
+    const scholar = $('a.bg-gray-800[href*="scholar.google.com"]').first();
+    if (!scholar.length) return;
+    $(`a.bg-gray-800[href="${SCOPUS_PROFILE_URL}"]`).remove();
+    scholar.after(`<a href="${SCOPUS_PROFILE_URL}" target="_blank" rel="noopener" class="bg-gray-800 border border-gray-700 rounded px-3 py-1.5 text-orange-400 hover:text-white hover:bg-orange-600 hover:border-orange-500 transition-all flex items-center gap-2"><img src="/assets/img/icons/scopus.svg" class="w-3.5 h-3.5 opacity-80" alt="Scopus" width="14" height="14"><span>Scopus</span></a>`);
 }
 
 function normalizeHead($) {
@@ -365,6 +375,7 @@ function renderPage($, page, lang) {
     $('link[rel="icon"], link[rel="shortcut icon"], link[rel="apple-touch-icon"]').remove();
     normalizeHead($);
     ensureIeeeBadge($);
+    ensureScopusBadge($);
     if (!page.noindex) applySeoHead($, page, lang);
     applyIcons($);
 
