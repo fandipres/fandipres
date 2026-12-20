@@ -8,3 +8,37 @@
     opacity: 1;
     transform: translateY(0);
 }
+
+/* Nama di header: animations.js menghapus "Simamora" lalu mengetik "Studio" sehingga terbaca "Presly Studio". */
+/* kolom grid 1fr ke 0fr: "Fandi " menyusut halus apa pun lebar hurufnya */
+.nama-depan { display: inline-grid; grid-template-columns: 1fr; vertical-align: bottom; transition: grid-template-columns .5s ease, opacity .35s; }
+.nama-depan > span { min-width: 0; overflow: hidden; white-space: pre; }
+.nama-presly { transition: color .4s; }
+.studio .nama-depan { grid-template-columns: 0fr; opacity: 0; }
+.studio .nama-presly, .studio .nama-akhir::after { color: #60a5fa; }
+.nama-akhir { position: relative; display: inline-block; }
+/* teks asli tetap ada (lebar tidak bergeser, pembaca layar tetap membaca nama), hanya dibuat bening */
+.nama-akhir[data-ketik] > span { color: transparent; }
+.nama-akhir[data-ketik]::after {
+    content: attr(data-ketik) "|"; content: attr(data-ketik) "|" / "";
+    position: absolute; left: 0; right: 0; top: 0; white-space: nowrap;
+}
+/* di layar sempit "Simamora" selalu di baris kedua, agar tinggi judul tidak berubah saat "Fandi" hilang */
+@media (max-width: 767px) { .nama-akhir { display: block; } }
+/* selama "Presly Studio" tampil, subjudul berganti teks About resmi Presly Studio */
+.subjudul { position: relative; transition: color .3s; }
+.subjudul::after {
+    content: attr(data-studio); content: attr(data-studio) / "";
+    position: absolute; left: 0; right: 0; top: 0; white-space: nowrap; color: #d1d5db; opacity: 0; /* sama dengan text-gray-300 subjudul asli */ transition: opacity .3s;
+}
+.studio .subjudul { color: transparent; }
+.studio .subjudul::after { opacity: 1; }
+@media (max-width: 767px) { .subjudul::after { font-size: min(.85em, 3.5vw); } }
+/* foto berbalik menjadi logo Presly Studio */
+.foto { position: relative; transform-style: preserve-3d; transition: transform .6s ease; }
+.foto img { backface-visibility: hidden; }
+.foto::after {
+    content: ""; position: absolute; inset: 0; border: 4px solid #fff; border-radius: 50%;
+    background: url(/assets/img/presly-studio.png) center / cover; transform: rotateY(180deg) translateZ(1px); backface-visibility: hidden;
+}
+.studio .foto { transform: perspective(600px) rotateY(180deg); }
