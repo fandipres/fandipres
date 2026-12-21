@@ -38,7 +38,7 @@
 .foto { position: relative; transform-style: preserve-3d; transition: transform .6s ease; }
 .foto img { backface-visibility: hidden; }
 .foto::after {
-    content: ""; position: absolute; inset: 0; border: 4px solid #fff; border-radius: 50%;
-    background: url(/assets/img/presly-studio.png) center / cover; transform: rotateY(180deg) translateZ(1px); backface-visibility: hidden;
+    content: ""; position: absolute; inset: 0; padding: 4px; border: 2px solid rgba(255, 255, 255, .25); border-radius: 50%; /* cincin sama dengan foto */
+    background: url(/assets/img/presly-studio.png) center / cover content-box; transform: rotateY(180deg) translateZ(1px); backface-visibility: hidden;
 }
 .studio .foto { transform: perspective(600px) rotateY(180deg); }
