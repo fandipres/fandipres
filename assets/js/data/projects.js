@@ -72,16 +72,6 @@ const projects = [
         tags: ["Web"]
     },
     {
-        title: "Lyricspedia",
-        description: {
-            short: { id: "Website pencarian ribuan lirik lagu Indonesia, Barat, dan lagu daerah lokal.", en: "A website for searching thousands of Indonesian, Western, and local song lyrics." },
-            long: { id: "Lyricspedia menghadirkan koleksi ribuan lirik lagu, mulai dari hits Indonesia dan Barat hingga lagu daerah lokal, lengkap dengan fitur pencarian yang mudah digunakan.", en: "Lyricspedia offers a growing collection of song lyrics, from Indonesian and Western hits to local regional songs, complete with an easy-to-use search feature." }
-        },
-        links: [{ url: "https://www.lyricspedia.my.id", label: "Website" }],
-        image: "/assets/img/projects/lyricspedia.webp",
-        tags: ["Blog"]
-    },
-    {
         title: "Monitoring",
         description: {
             short: { id: "Aplikasi web untuk memantau aktivitas di dalam ruangan lewat video real-time.", en: "A web app that monitors indoor activity through real-time camera video." },
@@ -132,15 +122,5 @@ const projects = [
         links: [{ url: "https://github.com/fandipres/to-do-list", label: "GitHub" }],
         image: "/assets/img/projects/to-do-list.webp",
         tags: ["Web"]
-    },
-    {
-        title: "Worshipedia",
-        description: {
-            short: { id: "Kumpulan lirik lagu rohani dan pujian Kristen untuk mengiringi ibadahmu.", en: "A collection of Christian worship and praise song lyrics for your devotion." },
-            long: { id: "Worshipedia menghimpun kumpulan lirik lagu rohani dan pujian Kristen dari berbagai gereja dan penyanyi, membantu mengiringi ibadah dan saat teduh sehari-hari.", en: "Worshipedia gathers Christian worship and praise song lyrics from various churches and artists, helping accompany your daily devotion and worship time." }
-        },
-        links: [{ url: "https://www.worshipedia.my.id", label: "Website" }],
-        image: "/assets/img/projects/worshipedia.webp",
-        tags: ["Blog"]
     },
 ];
