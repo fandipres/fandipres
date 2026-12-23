@@ -56,22 +56,22 @@ const siteTranslations = {
         academic: {
             title: { id: "Aktivitas Akademik", en: "Academic Activities" },
             description: {
-                id: "Di bagian ini, Anda bisa melihat lebih dalam kegiatan saya sebagai seorang akademisi.",
+                id: "Kegiatan saya sebagai dosen, dari mengajar dan meneliti sampai pengabdian.",
                 en: "In this section, you can take a deeper look at my activities as an academic."
             }
         },
         contact: {
             title: { id: "Mari Terhubung", en: "Let's Connect" },
             description: {
-                id: "Jika Anda memiliki pertanyaan atau ingin berkolaborasi, jangan ragu untuk menghubungi saya.",
+                id: "Ada pertanyaan atau ingin bekerja sama? Silakan hubungi saya.",
                 en: "If you have any questions or would like to collaborate, please do not hesitate to contact me."
             },
             email: {
-                id: "Untuk diskusi atau pertanyaan lebih lanjut, silakan kirim pesan ke alamat di bawah ini.",
+                id: "Kirim pesan ke alamat ini.",
                 en: "For further discussion or inquiries, please send a message to the address below."
             },
             socialMedia: {
-                id: "Anda bisa terhubung dengan saya melalui platform berikut.",
+                id: "Saya bisa dihubungi lewat platform berikut.",
                 en: "You can connect with me through the following platforms."
             }
         },

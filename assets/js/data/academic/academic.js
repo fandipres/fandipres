@@ -8,11 +8,11 @@ const academic = {
         link: "/research/",
     },
     communityService: {
-        description: { id: "Berbagi ilmu dan keahlian kepada masyarakat untuk dampak yang lebih luas.", en: "Sharing knowledge and expertise with the community to create a broader impact." },
+        description: { id: "Pelatihan dan kegiatan bersama sekolah dan masyarakat.", en: "Sharing knowledge and expertise with the community to create a broader impact." },
         link: "/community-service/",
     },
     thesis: {
-        description: { id: "Bimbingan tugas akhir mahasiswa dimana saya berperan sebagai pembimbing.", en: "Final year projects where I serve as a supervisor." },
+        description: { id: "Tugas akhir mahasiswa yang saya bimbing.", en: "Final year projects where I serve as a supervisor." },
         link: "/thesis/"
     },
     competition: {
@@ -28,11 +28,11 @@ const academic = {
         link: "/books/",
     },
     ipr: {
-        description: { id: "Perlindungan hukum terhadap karya saya pribadi maupun karya bersama.", en: "Legal protection for personal and collaborative creations." },
+        description: { id: "Hak kekayaan intelektual atas karya saya sendiri maupun bersama tim.", en: "Legal protection for personal and collaborative creations." },
         link: "/intellectual-property/"
     },
     talks: {
-        description: { id: "Berbagi wawasan dan pengalaman sebagai pembicara di berbagai forum.", en: "Sharing insights and experiences as a speaker at seminars and workshops." },
+        description: { id: "Acara yang saya isi sebagai pembicara.", en: "Sharing insights and experiences as a speaker at seminars and workshops." },
         link: "/talks/",
     },
 };
