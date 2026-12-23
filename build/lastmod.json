@@ -1,14 +1,14 @@
 {
   "index.html": {
-    "hash": "70937d59e70957f820020ae61a35897a759c7921c767e128a97d7bb9f67f5a27",
+    "hash": "a9e1644a4f8390435c5f0511b89eafd078d3d6bbee57206d5b84d234f55be796",
     "lastmod": "2026-12-23"
   },
   "en/index.html": {
-    "hash": "25b80313c1c99968fa42edcf3f3f698ece04c739654dca0e213d4709845f149f",
-    "lastmod": "2026-12-20"
+    "hash": "840849ac9a07c8e1d806659255725ab54f5a38074f3cf9b51d3bc198266ffd31",
+    "lastmod": "2026-12-23"
   },
   "experience/index.html": {
-    "hash": "22a86fc227ac286bf6a377ca3c1d676d52d0756abdbb361824849b616ee71822",
+    "hash": "d6caf05d8353155044575b36336918b0a1c3c653fd76d37411913bd4c215dc31",
     "lastmod": "2026-12-23"
   },
   "en/experience/index.html": {
@@ -32,7 +32,7 @@
     "lastmod": "2026-12-20"
   },
   "research/index.html": {
-    "hash": "9078b611db8b9ce1996c19c26592d42c1766ac2f8bc9c4eb4b813119669772d8",
+    "hash": "846d39f362d4b6731f4ed7306d0823120ccc86a39f086f5119197e562a8cacc1",
     "lastmod": "2026-12-23"
   },
   "en/research/index.html": {
@@ -48,20 +48,20 @@
     "lastmod": "2026-12-20"
   },
   "publications/index.html": {
-    "hash": "448e19703c2bc1e29c0e6a640f5b303ec05ba75e1f28b3220b911a1dec65e8b9",
+    "hash": "8226ceb7fd8663faf8c3cfca30cf0426a84e39df619daa7e44353f7aa01982ba",
     "lastmod": "2026-12-23"
   },
   "en/publications/index.html": {
-    "hash": "74176cac8c6998de11aa9cbbc6c794d8705a21a4b5a8c3931fd040b4540242e4",
-    "lastmod": "2026-12-20"
+    "hash": "77e8f1cbbcf55d0d06700a7941e8d033b086fc7539e7fa152c3b39f1579edb32",
+    "lastmod": "2026-12-23"
   },
   "books/index.html": {
-    "hash": "fab368f82ed6f131599ce1a218eccdeb307b7606f2cad165c50f3c899569fe8d",
+    "hash": "88aaa37d56ad5d47622de61446322e2fda0ea8e7326ce02103772d292a1f00c8",
     "lastmod": "2026-12-23"
   },
   "en/books/index.html": {
-    "hash": "08aee70989fe038777bd7f61d458963232d1ce3f4e088ffe173b6d81966de9d1",
-    "lastmod": "2026-12-20"
+    "hash": "6f442e57193c73c1b6ddb1a7010f6ffbbd358c1c9225840b81eba4d6c32416e7",
+    "lastmod": "2026-12-23"
   },
   "intellectual-property/index.html": {
     "hash": "67a401ff5d375387b390811ccff3bb6c42a1f2eb70b6896a7a2d31ab407a0e4b",
@@ -80,12 +80,12 @@
     "lastmod": "2026-12-20"
   },
   "projects/index.html": {
-    "hash": "e780c29b488febe975f93e4c6b9b015e942032cf72a498890f7b17664fe45623",
+    "hash": "2299a408473018f4aec81e2cc9f7ba91ea9532569dc0ac5fb6647f8833d52cf3",
     "lastmod": "2026-12-23"
   },
   "en/projects/index.html": {
-    "hash": "aa9f9f3ed4dcb4c6a2cda5066c761b1421e512b89c78a7a9b476980962799db5",
-    "lastmod": "2026-12-22"
+    "hash": "45061687dffb8b27fe2005950581729c1dd6bdb349689b8a7bcc8ef62034e21f",
+    "lastmod": "2026-12-23"
   },
   "thesis/index.html": {
     "hash": "abbae5e456d73f78347a0e09cdce233a1efe4d593d3817b0ebe92e0ebddb46b2",

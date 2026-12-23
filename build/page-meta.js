@@ -6,8 +6,8 @@ const NAME_KEYWORDS_EN = 'Fandi Presly Simamora, Fandi Presly, Fandi Simamora, f
 const PAGE_META = {
     home: {
         description: {
-            id: 'Fandi Presly Simamora, Dosen Teknik Informatika Universitas Mikroskil, peneliti, dan pengembang aplikasi. Jelajahi publikasi, penelitian, dan proyek saya.',
-            en: 'Fandi Presly Simamora, Informatics Engineering lecturer at Mikroskil University, researcher, and app developer. Explore my publications, research, and projects.'
+            id: 'Fandi Presly Simamora, dosen Teknik Informatika Universitas Mikroskil, peneliti, dan pengembang aplikasi. Isinya publikasi, penelitian, dan proyek saya.',
+            en: 'Fandi Presly Simamora, Informatics Engineering lecturer at Mikroskil University, researcher, and app developer. My publications, research, and projects.'
         },
         keywords: {
             id: `${NAME_KEYWORDS_ID}, dosen Universitas Mikroskil, dosen Teknik Informatika, peneliti, pengembang aplikasi`,
@@ -16,8 +16,8 @@ const PAGE_META = {
     },
     books: {
         description: {
-            id: 'Jelajahi karya tulis Fandi Presly Simamora dalam format buku dan book chapter, dengan fokus pada topik teknologi informasi dan pendidikan digital.',
-            en: 'Explore the books and book chapters written by Fandi Presly Simamora, focusing on information technology and digital education.'
+            id: 'Buku dan book chapter karya Fandi Presly Simamora, kebanyakan tentang teknologi informasi dan pendidikan digital.',
+            en: 'Books and book chapters by Fandi Presly Simamora, mostly about information technology and digital education.'
         },
         keywords: {
             id: `${NAME_KEYWORDS_ID}, buku, book chapter, penulis buku, teknologi informasi`,
@@ -66,7 +66,7 @@ const PAGE_META = {
     },
     experience: {
         description: {
-            id: 'Lihat riwayat pengalaman kerja Fandi Presly Simamora, dari perannya sebagai asisten lab hingga menjadi dosen di Universitas Mikroskil.',
+            id: 'Pengalaman kerja Fandi Presly Simamora, dari asisten lab sampai dosen di Universitas Mikroskil.',
             en: 'Work experience of Fandi Presly Simamora, from lab assistant to lecturer at Mikroskil University.'
         },
         keywords: {
@@ -86,8 +86,8 @@ const PAGE_META = {
     },
     projects: {
         description: {
-            id: 'Jelajahi portofolio proyek Fandi Presly Simamora: aplikasi web, Android, blog, dan konten digital seperti Extra, Jurnalpedia, Kapitalin, dan lainnya.',
-            en: 'Explore the project portfolio of Fandi Presly Simamora: web apps, Android apps, blogs, and digital content such as Extra, Jurnalpedia, Kapitalin, and more.'
+            id: 'Proyek Fandi Presly Simamora: aplikasi web, Android, blog, dan konten digital seperti Extra, Jurnalpedia, Kapitalin, dan lainnya.',
+            en: 'Projects by Fandi Presly Simamora: web apps, Android apps, blogs, and digital content such as Extra, Jurnalpedia, Kapitalin, and more.'
         },
         keywords: {
             id: `${NAME_KEYWORDS_ID}, portofolio proyek, aplikasi web, aplikasi Android, developer`,
@@ -96,8 +96,8 @@ const PAGE_META = {
     },
     publications: {
         description: {
-            id: 'Temukan kumpulan publikasi ilmiah oleh Fandi Presly Simamora yang telah terbit di berbagai jurnal terakreditasi Sinta dan prosiding konferensi nasional.',
-            en: 'Scientific publications by Fandi Presly Simamora in Sinta-accredited journals and national conference proceedings, with DOI and citation formats.'
+            id: 'Publikasi ilmiah Fandi Presly Simamora di jurnal terakreditasi Sinta dan prosiding konferensi, lengkap dengan DOI dan format sitasi.',
+            en: 'Scientific publications by Fandi Presly Simamora in Sinta-accredited journals and conference proceedings, with DOI and citation formats.'
         },
         keywords: {
             id: `${NAME_KEYWORDS_ID}, publikasi ilmiah, jurnal Sinta, artikel ilmiah`,
@@ -106,7 +106,7 @@ const PAGE_META = {
     },
     research: {
         description: {
-            id: 'Jelajahi daftar proyek penelitian yang dikerjakan oleh Fandi Presly Simamora, termasuk riset internal universitas dan hibah penelitian dosen pemula (PDP).',
+            id: 'Penelitian yang dikerjakan Fandi Presly Simamora, termasuk riset internal universitas dan hibah penelitian dosen pemula (PDP).',
             en: 'Research projects led by Fandi Presly Simamora, including university research and novice lecturer research grants (PDP).'
         },
         keywords: {
