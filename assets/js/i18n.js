@@ -63,8 +63,8 @@ const siteTranslations = {
         contact: {
             title: { id: "Mari Terhubung", en: "Let's Connect" },
             description: {
-                id: "Ada pertanyaan atau ingin bekerja sama? Silakan hubungi saya.",
-                en: "If you have any questions or would like to collaborate, please do not hesitate to contact me."
+                id: "Saya terbuka untuk kolaborasi riset, undangan menjadi pembicara, dan bimbingan mahasiswa. Silakan hubungi saya.",
+                en: "I am open to research collaboration, speaking invitations, and student supervision. Feel free to get in touch."
             },
             email: {
                 id: "Kirim pesan ke alamat ini.",
@@ -74,6 +74,10 @@ const siteTranslations = {
                 id: "Saya bisa dihubungi lewat platform berikut.",
                 en: "You can connect with me through the following platforms."
             }
+        },
+        bio: {
+            id: "Dreaming. Thinking. Doing. Saya mengajar Informatika di Universitas Mikroskil, sekaligus meneliti dan mengabdi kepada masyarakat. Saya suka mengubah ide menjadi sesuatu yang benar-benar bisa dipakai, baik lewat artikel, di ruang kelas, maupun dalam kegiatan bersama masyarakat. Selalu menjelajah, selalu berkembang.",
+            en: "Dreaming. Thinking. Doing. I teach Informatics at Universitas Mikroskil, where I also do research and community service. I like turning ideas into things people can actually use, whether in a paper, a classroom, or a community project. Always exploring, always evolving, all the -ing things."
         },
         featuredProjects: { id: "Proyek Unggulan", en: "Featured Projects" },
         latestEdu: { id: "Pendidikan Terbaru", en: "Latest Education" },

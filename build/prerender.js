@@ -194,13 +194,13 @@ function normalizeHead($) {
     // The profile photo is the first thing on every page: never lazy-load it, reserve its space, load it first.
     $('img[src="/assets/img/profile.jpg"]').each((_, el) => {
         const cls = $(el).attr('class') || '';
-        const size = cls.includes('w-36') ? 144 : (cls.includes('w-24') ? 96 : null);
+        const size = cls.includes('w-36') ? 144 : (cls.includes('w-24') ? 96 : (cls.includes('w-16') ? 64 : null));
         $(el).removeAttr('loading');
         if (size) {
             $(el).attr('width', String(size));
             $(el).attr('height', String(size));
         }
-        if (cls.includes('w-36')) $(el).attr('fetchpriority', 'high');
+        if (cls.includes('w-36') || cls.includes('w-16')) $(el).attr('fetchpriority', 'high');
     });
 }
 
@@ -369,6 +369,8 @@ function renderPage($, page, lang) {
     $('[data-i18n]').each((_, el) => {
         $(el).text(S.t($(el).attr('data-i18n')));
     });
+    $('#back-to-top').attr('aria-label', lang === 'id' ? 'Kembali ke atas' : 'Back to top');
+    $('main input[type="text"], main input[type="search"]').attr('aria-label', S.t('ipr.searchPlaceholder'));
     $('#lang-text').text(lang === 'id' ? 'EN' : 'ID');
     $('#lang-toggle-mobile').text(lang === 'id' ? 'Switch to English' : 'Ganti ke Bahasa Indonesia');
 

@@ -42,3 +42,8 @@
     background: url(/assets/img/presly-studio.png) center / cover content-box; transform: rotateY(180deg) translateZ(1px); backface-visibility: hidden;
 }
 .studio .foto { transform: perspective(600px) rotateY(180deg); }
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto !important; }
+    .fade-in-section { opacity: 1; transform: none; transition: none; }
+}

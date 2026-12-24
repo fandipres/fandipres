@@ -26,14 +26,14 @@ function updateSortIcons() {
         if (!icon) return;
 
         if (currentSort.column === col) {
-            icon.classList.remove('text-gray-500');
+            icon.classList.remove('text-gray-400');
             icon.classList.add('text-blue-400');
             icon.innerHTML = (currentSort.direction === 'asc')
                 ? `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path>`
                 : `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>`;
         } else {
             icon.classList.remove('text-blue-400');
-            icon.classList.add('text-gray-500');
+            icon.classList.add('text-gray-400');
             icon.innerHTML = `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4"></path>`;
         }
     });

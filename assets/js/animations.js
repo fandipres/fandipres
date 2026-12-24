@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
     }, {
-        threshold: 0.1
+        threshold: 0 // a ratio would leave sections taller than the screen invisible until scrolled
     });
 
     sections.forEach(section => {

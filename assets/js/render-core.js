@@ -9,7 +9,7 @@ function buildAssetsHtml(item, extraLinks) {
         const link = item.assets ? item.assets[key] : undefined;
         const label = t(`asset.${key}`);
         if (link === "") {
-            assetLinks.push({ label: label, html: `<span class="text-gray-600 cursor-default text-sm font-medium">${label}</span>` });
+            assetLinks.push({ label: label, html: `<span class="text-gray-500 cursor-default text-sm font-medium">${label}</span>` });
         } else if (link) {
             assetLinks.push({ label: label, html: `<a href="${link}" target="_blank" rel="noopener" class="${ACTION_LINK_CLASS}">${LINK_ICON_SVG}${label}</a>` });
         }
@@ -24,6 +24,11 @@ function buildCiteButtonHtml(item) {
     return `<button type="button" data-cite-id="${item.id}" class="${ACTION_LINK_CLASS}"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h8M8 11h8m-8 4h5M5 3h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2z"></path></svg>${t('cite.button')}</button>`;
 }
 
+// Academic CV convention: the site owner's name stands out in author/team lists.
+function emphasizeOwner(names, colorClass) {
+    return names.map(name => name === 'Fandi Presly Simamora' ? `<strong class="font-semibold ${colorClass}">${name}</strong>` : name);
+}
+
 function buildItemsHtml(containerId, data, limit) {
     const itemsToRender = limit ? data.slice(0, limit) : data;
     let html = '';
@@ -36,12 +41,12 @@ function buildItemsHtml(containerId, data, limit) {
 
         const descText = getVal(item.description);
         const descriptionHtml = item.link
-            ? `<a href="${item.link}" target="_blank" class="mt-2 block text-gray-500 hover:text-blue-400 text-sm leading-relaxed transition-colors duration-300">${descText}</a>`
-            : `<p class="mt-2 text-gray-500 text-sm leading-relaxed">${descText}</p>`;
+            ? `<a href="${item.link}" target="_blank" class="mt-2 block text-gray-400 hover:text-blue-400 text-sm leading-relaxed transition-colors duration-300">${descText}</a>`
+            : `<p class="mt-2 text-gray-400 text-sm leading-relaxed">${descText}</p>`;
 
         html += `
             <div class="flex flex-col sm:flex-row gap-4 sm:gap-6 group">
-                <div class="flex-shrink-0 sm:w-48 text-gray-500 font-medium text-sm pt-1 uppercase tracking-wider sticky top-24 self-start">
+                <div class="flex-shrink-0 sm:w-48 text-gray-400 font-medium text-sm pt-1 uppercase tracking-wider sticky top-24 self-start">
                     ${getVal(item.year)}
                 </div>
                 <div class="border-l-4 border-gray-800 pl-4 sm:pl-8 flex-grow transition-colors duration-300 hover:border-gray-700">
@@ -91,7 +96,7 @@ function buildDetailItemsHtml(containerId, data) {
 
             const tags = [];
             if (item.category) tags.push(getVal(item.category));
-            const tagsHtml = tags.length > 0 ? `<p class="mt-1 text-sm text-gray-500">${tags.join(' • ')}</p>` : '';
+            const tagsHtml = tags.length > 0 ? `<p class="mt-1 text-sm text-gray-400">${tags.join(' • ')}</p>` : '';
 
             let studentsHtml = '';
             if (item.team && item.team.length > 0) {
@@ -102,7 +107,7 @@ function buildDetailItemsHtml(containerId, data) {
                     studentList.push(...parts);
                 });
 
-                studentsHtml = `<p class="mt-1 text-sm text-gray-500">${t('labels.team')}: ${studentList.join(', ')}</p>`;
+                studentsHtml = `<p class="mt-1 text-sm text-gray-400">${t('labels.team')}: ${emphasizeOwner(studentList, 'text-gray-100').join(', ')}</p>`;
             }
 
             const rawDesc = getVal(item.description);
@@ -116,18 +121,18 @@ function buildDetailItemsHtml(containerId, data) {
                     const parts = txt.split(',').map(s => s.trim()).filter(s => s);
                     classList.push(...parts);
                 });
-                detailsListHtml = `<p class="mt-1 text-sm text-gray-500">${t('labels.classes')}: ${classList.join(', ')}</p>`;
+                detailsListHtml = `<p class="mt-1 text-sm text-gray-400">${t('labels.classes')}: ${classList.join(', ')}</p>`;
             }
             else if (containerId === 'pengajaran-lengkap' && rawDesc && !item.classes) {
                 const classes = rawDesc.split(',').map(s => s.trim().replace(/\.$/, '')).filter(s => s);
-                detailsListHtml = `<p class="mt-1 text-sm text-gray-500">${t('labels.classes')}: ${classes.join(', ')}</p>`;
+                detailsListHtml = `<p class="mt-1 text-sm text-gray-400">${t('labels.classes')}: ${classes.join(', ')}</p>`;
             }
             else if (rawDesc) {
-                descriptionHtml = `<p class="mt-3 text-gray-500 text-sm leading-relaxed">${rawDesc}</p>`;
+                descriptionHtml = `<p class="mt-3 text-gray-400 text-sm leading-relaxed">${rawDesc}</p>`;
             }
 
             if ((item.classes || (containerId !== 'pengajaran-lengkap')) && rawDesc) {
-                descriptionHtml = `<p class="mt-3 text-gray-500 text-sm leading-relaxed">${rawDesc}</p>`;
+                descriptionHtml = `<p class="mt-3 text-gray-400 text-sm leading-relaxed">${rawDesc}</p>`;
             }
 
             const extraLinks = [];
@@ -143,7 +148,7 @@ function buildDetailItemsHtml(containerId, data) {
 
         html += `
         <div class="flex flex-col sm:flex-row gap-4 sm:gap-6 group">
-            <div class="flex-shrink-0 sm:w-48 text-gray-500 font-medium text-sm pt-1 sticky top-24 self-start uppercase tracking-wider">${year}</div>
+            <div class="flex-shrink-0 sm:w-48 text-gray-400 font-medium text-sm pt-1 sticky top-24 self-start uppercase tracking-wider">${year}</div>
             <div class="border-l-4 border-gray-800 pl-4 sm:pl-8 flex-grow transition-colors duration-300 group-hover:border-gray-700">
                 ${itemsHtml}
             </div>
@@ -181,19 +186,19 @@ function buildAcademicHtml(activities) {
         const icon = icons[key] || icons.teaching;
 
         html += `
-        <a href="${activity.link}" class="group block p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
-            <div class="flex items-center gap-4 mb-3">
+        <a href="${activity.link}" class="group block p-4 md:p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
+            <div class="flex flex-col items-start gap-3 md:flex-row md:items-center md:gap-4 md:mb-3">
                 <div class="flex-shrink-0 p-2 bg-blue-900/30 rounded-lg text-blue-400 group-hover:text-white group-hover:bg-blue-600 transition-colors">
                     ${icon}
                 </div>
                 <div class="min-w-0">
-                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
+                    <h3 class="text-base md:text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
                         ${titleText}</h3>
                     ${buildCountLineHtml(key, counts)}
                 </div>
             </div>
 
-            <p class="text-gray-400 text-sm leading-relaxed">${getVal(activity.description)}</p>
+            <p class="hidden md:block text-gray-400 text-sm leading-relaxed">${getVal(activity.description)}</p>
         </a>`;
     }
     return html;
@@ -214,7 +219,7 @@ function buildProjectsHtml(data, limit) {
         const emptyMsg = (typeof currentLang !== 'undefined' && currentLang === 'id')
             ? 'Tidak ada proyek untuk kategori ini.'
             : 'No projects found for this category.';
-        return `<p class="col-span-full text-center text-gray-500 italic py-10">${emptyMsg}</p>`;
+        return `<p class="col-span-full text-center text-gray-400 italic py-10">${emptyMsg}</p>`;
     }
 
     const THUMBNAIL_TEMPLATES = new Set(['web', 'android', 'content', 'blog']);
@@ -254,7 +259,7 @@ function buildProjectsHtml(data, limit) {
 
         let linksHtml = '';
         if (item.links && item.links.length > 0) {
-            const sortedLinks = [...item.links].sort((a, b) => {
+            const sortedLinks = item.links.filter(link => link.url).sort((a, b) => {
                 const labelA = typeof getVal === 'function' ? getVal(a.label) : a.label;
                 const labelB = typeof getVal === 'function' ? getVal(b.label) : b.label;
                 return getLinkPriority(labelA) - getLinkPriority(labelB);
@@ -263,7 +268,7 @@ function buildProjectsHtml(data, limit) {
                 const labelText = typeof getVal === 'function' ? getVal(link.label) : link.label;
                 const iconSvg = getIcon(labelText);
 
-                return `<a href="${link.url}" target="_blank" title="${labelText}" aria-label="${labelText}" class="flex items-center justify-center w-8 h-8 text-gray-500 hover:text-white transition-colors duration-300">${iconSvg}</a>`;
+                return `<a href="${link.url}" target="_blank" title="${labelText}" aria-label="${labelText}" class="flex items-center justify-center w-8 h-8 text-gray-400 hover:text-white transition-colors duration-300">${iconSvg}</a>`;
             }).join('');
 
             linksHtml = `<div class="flex items-center gap-2">${linksInnerHtml}</div>`;
@@ -291,7 +296,7 @@ function buildProjectsHtml(data, limit) {
             </div>` : '');
 
         html += `
-        <div class="bg-gray-800 border border-gray-700 rounded-2xl shadow-lg text-left h-full flex flex-col overflow-hidden hover:border-gray-500 hover:shadow-2xl hover:shadow-black/40 transition-all duration-300 group">
+        <div class="bg-gray-800 border border-gray-700 rounded-lg shadow-lg text-left h-full flex flex-col overflow-hidden hover:border-gray-500 hover:shadow-2xl hover:shadow-black/40 transition-all duration-300 group">
             ${thumbHtml}
             <div class="p-6 flex flex-col flex-grow">
                 <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
@@ -405,7 +410,7 @@ function buildHakiTableHtml(data) {
 
         return `
             <tr class="block md:table-row bg-gray-800/50 rounded-xl p-4 md:p-0 border border-gray-700 md:border-0">
-                <td colspan="5" class="p-8 text-center text-gray-500 italic block md:table-cell">
+                <td colspan="5" class="p-8 text-center text-gray-400 italic block md:table-cell">
                     ${emptyMsg}
                 </td>
             </tr>`;
@@ -430,42 +435,42 @@ function buildHakiTableHtml(data) {
         const titleHtml = hasLink
             ? `<a href="${item.link}" target="_blank" class="text-white font-bold text-lg mb-1 hover:text-blue-400 transition-colors inline-flex items-center gap-2">
                  ${titleText}
-                 <svg class="w-4 h-4 text-gray-500 opacity-50 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                 <svg class="w-4 h-4 text-gray-400 opacity-50 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                </a>`
             : `<h3 class="text-white font-bold text-lg mb-1 group-hover:text-blue-400 transition-colors">${titleText}</h3>`;
 
-        const descHtml = descText ? `<p class="text-gray-500 text-sm leading-relaxed line-clamp-2 mt-2 md:mt-1">${descText}</p>` : '';
+        const descHtml = descText ? `<p class="text-gray-400 text-sm leading-relaxed line-clamp-2 mt-2 md:mt-1">${descText}</p>` : '';
 
         return `
         <tr class="group block md:table-row bg-gray-900 md:bg-transparent rounded-xl md:rounded-none border border-gray-800 md:border-0 md:border-b md:border-gray-800/50 hover:bg-gray-800/50 transition-colors duration-200 shadow-lg md:shadow-none mb-6 md:mb-0 relative overflow-hidden md:overflow-visible">
 
             <td class="block md:table-cell p-4 md:p-6 align-top text-gray-400 font-mono text-sm whitespace-nowrap font-bold border-b border-gray-800 md:border-0">
-                <span class="md:hidden text-xs uppercase text-gray-500 font-bold tracking-wider mb-1 block">${labels.year}</span>
+                <span class="md:hidden text-xs uppercase text-gray-400 font-bold tracking-wider mb-1 block">${labels.year}</span>
                 ${item.year}
             </td>
 
             <td class="block md:table-cell p-4 md:p-6 align-top border-b border-gray-800 md:border-0">
-                <span class="md:hidden text-xs uppercase text-gray-500 font-bold tracking-wider mb-2 block">${labels.title}</span>
+                <span class="md:hidden text-xs uppercase text-gray-400 font-bold tracking-wider mb-2 block">${labels.title}</span>
                 ${titleHtml}
                 ${descHtml}
             </td>
 
             <td class="block md:table-cell p-4 md:p-6 align-top whitespace-nowrap border-b border-gray-800 md:border-0">
-                <span class="md:hidden text-xs uppercase text-gray-500 font-bold tracking-wider mb-2 block">${labels.type}</span>
+                <span class="md:hidden text-xs uppercase text-gray-400 font-bold tracking-wider mb-2 block">${labels.type}</span>
                 <span class="inline-flex items-center px-2.5 py-1 md:py-0.5 rounded text-xs font-medium ${badgeColor}">
                     ${typeText}
                 </span>
             </td>
 
             <td class="block md:table-cell p-4 md:p-6 align-top whitespace-nowrap border-b border-gray-800 md:border-0">
-                <span class="md:hidden text-xs uppercase text-gray-500 font-bold tracking-wider mb-2 block">${labels.num}</span>
+                <span class="md:hidden text-xs uppercase text-gray-400 font-bold tracking-wider mb-2 block">${labels.num}</span>
                 <code class="text-green-400 font-mono text-sm font-bold bg-black/30 px-2 py-1 rounded w-fit border border-gray-700/50 select-all block md:inline-block">
                     ${item.number}
                 </code>
             </td>
 
             <td class="block md:table-cell p-4 md:p-6 align-top whitespace-nowrap">
-                <span class="md:hidden text-xs uppercase text-gray-500 font-bold tracking-wider mb-1 block">${labels.iss}</span>
+                <span class="md:hidden text-xs uppercase text-gray-400 font-bold tracking-wider mb-1 block">${labels.iss}</span>
                 <span class="text-sm text-gray-300 font-medium">
                     ${item.issuer || 'Indonesia'}
                 </span>
@@ -526,27 +531,27 @@ function buildCvHtml() {
     })();
 
     const resHtml = (typeof research !== 'undefined' ? research : []).map(x =>
-        cvEntry(x.year, getVal(x.title), [getVal(x.subtitle), catRole(x), (x.team && x.team.length) ? `${t('labels.team')}: ${x.team.join(', ')}` : ''])
+        cvEntry(x.year, getVal(x.title), [getVal(x.subtitle), catRole(x), (x.team && x.team.length) ? `${t('labels.team')}: ${emphasizeOwner(x.team, 'text-gray-900').join(', ')}` : ''])
     ).join('');
 
     const csHtml = (typeof communityService !== 'undefined' ? communityService : []).map(x =>
-        cvEntry(x.year, getVal(x.title), [getVal(x.subtitle), catRole(x), (x.team && x.team.length) ? `${t('labels.team')}: ${x.team.join(', ')}` : ''])
+        cvEntry(x.year, getVal(x.title), [getVal(x.subtitle), catRole(x), (x.team && x.team.length) ? `${t('labels.team')}: ${emphasizeOwner(x.team, 'text-gray-900').join(', ')}` : ''])
     ).join('');
 
     const thesisHtml = (typeof thesis !== 'undefined' ? thesis : []).map(x =>
-        cvEntry(x.year, getVal(x.title), [getVal(x.subtitle), catRole(x), (x.team && x.team.length) ? `${t('labels.team')}: ${x.team.join(', ')}` : ''])
+        cvEntry(x.year, getVal(x.title), [getVal(x.subtitle), catRole(x), (x.team && x.team.length) ? `${t('labels.team')}: ${emphasizeOwner(x.team, 'text-gray-900').join(', ')}` : ''])
     ).join('');
 
     const compHtml = (typeof competition !== 'undefined' ? competition : []).map(x =>
-        cvEntry(x.year, getVal(x.title), [getVal(x.subtitle), catRole(x), x.achievement ? getVal(x.achievement) : '', (x.team && x.team.length) ? `${t('labels.team')}: ${x.team.join(', ')}` : ''])
+        cvEntry(x.year, getVal(x.title), [getVal(x.subtitle), catRole(x), x.achievement ? getVal(x.achievement) : '', (x.team && x.team.length) ? `${t('labels.team')}: ${emphasizeOwner(x.team, 'text-gray-900').join(', ')}` : ''])
     ).join('');
 
     const pubHtml = (typeof publications !== 'undefined' ? publications : []).map(x =>
-        cvEntry(x.year, getVal(x.title), [getVal(x.subtitle), [x.rank ? getVal(x.rank) : '', catRole(x)].filter(Boolean).join(' • '), (x.team && x.team.length) ? `${t('labels.team')}: ${x.team.join(', ')}` : ''])
+        cvEntry(x.year, getVal(x.title), [getVal(x.subtitle), [x.rank ? getVal(x.rank) : '', catRole(x)].filter(Boolean).join(' • '), (x.team && x.team.length) ? `${t('labels.team')}: ${emphasizeOwner(x.team, 'text-gray-900').join(', ')}` : ''])
     ).join('');
 
     const bookHtml = (typeof books !== 'undefined' ? books : []).map(x =>
-        cvEntry(x.year, getVal(x.title), [getVal(x.subtitle), catRole(x), (x.team && x.team.length) ? `${t('labels.team')}: ${x.team.join(', ')}` : ''])
+        cvEntry(x.year, getVal(x.title), [getVal(x.subtitle), catRole(x), (x.team && x.team.length) ? `${t('labels.team')}: ${emphasizeOwner(x.team, 'text-gray-900').join(', ')}` : ''])
     ).join('');
 
     const iprHtml = (typeof ipr !== 'undefined' ? ipr : []).map(x =>
@@ -625,7 +630,7 @@ function buildCountLineHtml(key, counts) {
     const unit = siteTranslations.counts && siteTranslations.counts[key];
     if (value === null || value === undefined || !unit) return '';
     const label = (currentLang === 'en' && value === 1 && unit.enOne) ? unit.enOne : getVal(unit);
-    return `<p class="mt-1 text-xs tracking-wide text-gray-500 group-hover:text-gray-400 transition-colors"><span class="font-semibold text-blue-300">${value}</span> ${label}</p>`;
+    return `<p class="mt-1 text-xs tracking-wide text-gray-400 group-hover:text-gray-300 transition-colors"><span class="font-semibold text-blue-300">${value}</span> ${label}</p>`;
 }
 
 function escapeHtml(text) {
