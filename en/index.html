@@ -67,7 +67,7 @@
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                                     </svg>
                                 </button></a>
-                            <div class="absolute left-0 mt-0 w-56 rounded-md shadow-lg bg-gray-900 border border-gray-700 ring-1 ring-black ring-opacity-5 focus:outline-none opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform origin-top-left z-50">
+                            <div class="absolute left-0 mt-0 w-56 rounded-md shadow-lg bg-gray-900 border border-gray-700 ring-1 ring-black ring-opacity-5 focus:outline-none opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 transform origin-top-left z-50">
                                 <div class="py-1">
                                     <a href="/en/teaching/" class="block px-4 py-2 text-sm text-gray-300 hover:bg-gray-800 hover:text-white transition-colors border-b border-gray-800/50" data-i18n="navbar.teaching">Teaching</a>
                                     <a href="/en/research/" class="block px-4 py-2 text-sm text-gray-300 hover:bg-gray-800 hover:text-white transition-colors border-b border-gray-800/50" data-i18n="navbar.research">Research</a>
@@ -90,7 +90,7 @@
                         <span id="lang-text">ID</span>
                     </button>
                     <div class="-mr-2 flex md:hidden">
-                        <button id="mobile-menu-btn" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none">
+                        <button id="mobile-menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700">
                             <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
                             </svg>
@@ -141,38 +141,35 @@
                             <span>SINTA</span>
                         </a>
                     </div>
-                    <p class="mt-6 text-gray-400 text-m leading-relaxed max-w-4xl">Dreaming. Thinking. Doing. I teach
-                        Informatics at Universitas Mikroskil, where I also do research and community service. I like
-                        turning ideas into things people can actually use, whether in a paper, a classroom, or a
-                        community project. Always exploring, always evolving, all the -ing things.</p>
+                    <p class="mt-6 text-gray-400 text-base leading-relaxed max-w-4xl" data-i18n="sections.bio">Dreaming. Thinking. Doing. I teach Informatics at Universitas Mikroskil, where I also do research and community service. I like turning ideas into things people can actually use, whether in a paper, a classroom, or a community project. Always exploring, always evolving, all the -ing things.</p>
                 </div>
             </div>
         </div>
     </header>
     <main>
-                <section id="sect-experience" class="bg-gray-900 py-16 fade-in-section">
+        <section id="sect-experience" class="bg-gray-900 py-16 fade-in-section">
             <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 text-left">
                 <h2 class="text-3xl font-bold mb-10" data-i18n="sections.latestWork">Latest Experience</h2>
                 <div id="pekerjaan-terbaru" class="space-y-8"><div class="space-y-8">
             <div class="flex flex-col sm:flex-row gap-4 sm:gap-6 group">
-                <div class="flex-shrink-0 sm:w-48 text-gray-500 font-medium text-sm pt-1 uppercase tracking-wider sticky top-24 self-start">
+                <div class="flex-shrink-0 sm:w-48 text-gray-400 font-medium text-sm pt-1 uppercase tracking-wider sticky top-24 self-start">
                     October 2024 - Present
                 </div>
                 <div class="border-l-4 border-gray-800 pl-4 sm:pl-8 flex-grow transition-colors duration-300 hover:border-gray-700">
                     <h3 class="text-xl font-bold text-white">Secretary of Undergraduate Program in Informatics Engineering</h3>
                     <p class="mt-1 text-base text-blue-300 font-medium tracking-wide">Mikroskil University, Medan</p>
-                    <p class="mt-2 text-gray-500 text-sm leading-relaxed"></p>
+                    <p class="mt-2 text-gray-400 text-sm leading-relaxed"></p>
                     
                 </div>
             </div>
             <div class="flex flex-col sm:flex-row gap-4 sm:gap-6 group">
-                <div class="flex-shrink-0 sm:w-48 text-gray-500 font-medium text-sm pt-1 uppercase tracking-wider sticky top-24 self-start">
+                <div class="flex-shrink-0 sm:w-48 text-gray-400 font-medium text-sm pt-1 uppercase tracking-wider sticky top-24 self-start">
                     September 2022 - Present
                 </div>
                 <div class="border-l-4 border-gray-800 pl-4 sm:pl-8 flex-grow transition-colors duration-300 hover:border-gray-700">
                     <h3 class="text-xl font-bold text-white">Lecturer of Undergraduate Program in Informatics Engineering</h3>
                     <p class="mt-1 text-base text-blue-300 font-medium tracking-wide">Mikroskil University, Medan</p>
-                    <p class="mt-2 text-gray-500 text-sm leading-relaxed"></p>
+                    <p class="mt-2 text-gray-400 text-sm leading-relaxed"></p>
                     
                 </div>
             </div></div></div>
@@ -186,24 +183,24 @@
                 <h2 class="text-3xl font-bold mb-10" data-i18n="sections.latestEdu">Latest Education</h2>
                 <div id="pendidikan-terbaru" class="space-y-8"><div class="space-y-8">
             <div class="flex flex-col sm:flex-row gap-4 sm:gap-6 group">
-                <div class="flex-shrink-0 sm:w-48 text-gray-500 font-medium text-sm pt-1 uppercase tracking-wider sticky top-24 self-start">
+                <div class="flex-shrink-0 sm:w-48 text-gray-400 font-medium text-sm pt-1 uppercase tracking-wider sticky top-24 self-start">
                     September 2022 - October 2024
                 </div>
                 <div class="border-l-4 border-gray-800 pl-4 sm:pl-8 flex-grow transition-colors duration-300 hover:border-gray-700">
                     <h3 class="text-xl font-bold text-white">Master of Information Technology (M.Kom.)</h3>
                     <p class="mt-1 text-base text-blue-300 font-medium tracking-wide">Mikroskil University, Medan</p>
-                    <a href="https://repository.mikroskil.ac.id/id/eprint/3685/" target="_blank" class="mt-2 block text-gray-500 hover:text-blue-400 text-sm leading-relaxed transition-colors duration-300">Thesis: Hyperparameter Tuning of BiLSTM Using Bayesian Optimization for Stock Price Prediction.</a>
+                    <a href="https://repository.mikroskil.ac.id/id/eprint/3685/" target="_blank" class="mt-2 block text-gray-400 hover:text-blue-400 text-sm leading-relaxed transition-colors duration-300">Thesis: Hyperparameter Tuning of BiLSTM Using Bayesian Optimization for Stock Price Prediction.</a>
                     
                 </div>
             </div>
             <div class="flex flex-col sm:flex-row gap-4 sm:gap-6 group">
-                <div class="flex-shrink-0 sm:w-48 text-gray-500 font-medium text-sm pt-1 uppercase tracking-wider sticky top-24 self-start">
+                <div class="flex-shrink-0 sm:w-48 text-gray-400 font-medium text-sm pt-1 uppercase tracking-wider sticky top-24 self-start">
                     September 2018 - October 2022
                 </div>
                 <div class="border-l-4 border-gray-800 pl-4 sm:pl-8 flex-grow transition-colors duration-300 hover:border-gray-700">
                     <h3 class="text-xl font-bold text-white">Bachelor of Informatics Engineering (S.Kom.)</h3>
                     <p class="mt-1 text-base text-blue-300 font-medium tracking-wide">Mikroskil University, Medan</p>
-                    <a href="https://repository.mikroskil.ac.id/id/eprint/365/" target="_blank" class="mt-2 block text-gray-500 hover:text-blue-400 text-sm leading-relaxed transition-colors duration-300">Undergraduate Thesis: Web Based Activity Monitoring Applications Development Using Improved Mask R CNN Algorithm.</a>
+                    <a href="https://repository.mikroskil.ac.id/id/eprint/365/" target="_blank" class="mt-2 block text-gray-400 hover:text-blue-400 text-sm leading-relaxed transition-colors duration-300">Undergraduate Thesis: Web Based Activity Monitoring Applications Development Using Improved Mask R CNN Algorithm.</a>
                     
                 </div>
             </div></div></div>
@@ -216,132 +213,132 @@
             <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 text-left">
                 <h2 class="text-3xl font-bold mb-4" data-i18n="sections.academic.title">Academic Activities</h2>
                 <p class="text-gray-400 mb-10" data-i18n="sections.academic.description">In this section, you can take a deeper look at my activities as an academic.</p>
-                <div id="aktivitas-akademik-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <a href="/en/teaching/" class="group block p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
-            <div class="flex items-center gap-4 mb-3">
+                <div id="aktivitas-akademik-container" class="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-8">
+        <a href="/en/teaching/" class="group block p-4 md:p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
+            <div class="flex flex-col items-start gap-3 md:flex-row md:items-center md:gap-4 md:mb-3">
                 <div class="flex-shrink-0 p-2 bg-blue-900/30 rounded-lg text-blue-400 group-hover:text-white group-hover:bg-blue-600 transition-colors">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222"></path></svg>
                 </div>
                 <div class="min-w-0">
-                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
+                    <h3 class="text-base md:text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
                         Teaching</h3>
-                    <p class="mt-1 text-xs tracking-wide text-gray-500 group-hover:text-gray-400 transition-colors"><span class="font-semibold text-blue-300">23</span> classes</p>
+                    <p class="mt-1 text-xs tracking-wide text-gray-400 group-hover:text-gray-300 transition-colors"><span class="font-semibold text-blue-300">23</span> classes</p>
                 </div>
             </div>
 
-            <p class="text-gray-400 text-sm leading-relaxed">List of courses and classes I teach at the university.</p>
+            <p class="hidden md:block text-gray-400 text-sm leading-relaxed">List of courses and classes I teach at the university.</p>
         </a>
-        <a href="/en/research/" class="group block p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
-            <div class="flex items-center gap-4 mb-3">
+        <a href="/en/research/" class="group block p-4 md:p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
+            <div class="flex flex-col items-start gap-3 md:flex-row md:items-center md:gap-4 md:mb-3">
                 <div class="flex-shrink-0 p-2 bg-blue-900/30 rounded-lg text-blue-400 group-hover:text-white group-hover:bg-blue-600 transition-colors">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
                 </div>
                 <div class="min-w-0">
-                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
+                    <h3 class="text-base md:text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
                         Research</h3>
-                    <p class="mt-1 text-xs tracking-wide text-gray-500 group-hover:text-gray-400 transition-colors"><span class="font-semibold text-blue-300">8</span> research projects</p>
+                    <p class="mt-1 text-xs tracking-wide text-gray-400 group-hover:text-gray-300 transition-colors"><span class="font-semibold text-blue-300">8</span> research projects</p>
                 </div>
             </div>
 
-            <p class="text-gray-400 text-sm leading-relaxed">Research projects conducted as a lead or co-researcher.</p>
+            <p class="hidden md:block text-gray-400 text-sm leading-relaxed">Research projects conducted as a lead or co-researcher.</p>
         </a>
-        <a href="/en/community-service/" class="group block p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
-            <div class="flex items-center gap-4 mb-3">
+        <a href="/en/community-service/" class="group block p-4 md:p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
+            <div class="flex flex-col items-start gap-3 md:flex-row md:items-center md:gap-4 md:mb-3">
                 <div class="flex-shrink-0 p-2 bg-blue-900/30 rounded-lg text-blue-400 group-hover:text-white group-hover:bg-blue-600 transition-colors">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
                 </div>
                 <div class="min-w-0">
-                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
+                    <h3 class="text-base md:text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
                         Community Service</h3>
-                    <p class="mt-1 text-xs tracking-wide text-gray-500 group-hover:text-gray-400 transition-colors"><span class="font-semibold text-blue-300">5</span> activities</p>
+                    <p class="mt-1 text-xs tracking-wide text-gray-400 group-hover:text-gray-300 transition-colors"><span class="font-semibold text-blue-300">5</span> activities</p>
                 </div>
             </div>
 
-            <p class="text-gray-400 text-sm leading-relaxed">Sharing knowledge and expertise with the community to create a broader impact.</p>
+            <p class="hidden md:block text-gray-400 text-sm leading-relaxed">Sharing knowledge and expertise with the community to create a broader impact.</p>
         </a>
-        <a href="/en/thesis/" class="group block p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
-            <div class="flex items-center gap-4 mb-3">
+        <a href="/en/thesis/" class="group block p-4 md:p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
+            <div class="flex flex-col items-start gap-3 md:flex-row md:items-center md:gap-4 md:mb-3">
                 <div class="flex-shrink-0 p-2 bg-blue-900/30 rounded-lg text-blue-400 group-hover:text-white group-hover:bg-blue-600 transition-colors">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
                 </div>
                 <div class="min-w-0">
-                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
+                    <h3 class="text-base md:text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
                         Thesis Supervision</h3>
-                    <p class="mt-1 text-xs tracking-wide text-gray-500 group-hover:text-gray-400 transition-colors"><span class="font-semibold text-blue-300">3</span> theses</p>
+                    <p class="mt-1 text-xs tracking-wide text-gray-400 group-hover:text-gray-300 transition-colors"><span class="font-semibold text-blue-300">3</span> theses</p>
                 </div>
             </div>
 
-            <p class="text-gray-400 text-sm leading-relaxed">Final year projects where I serve as a supervisor.</p>
+            <p class="hidden md:block text-gray-400 text-sm leading-relaxed">Final year projects where I serve as a supervisor.</p>
         </a>
-        <a href="/en/competition/" class="group block p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
-            <div class="flex items-center gap-4 mb-3">
+        <a href="/en/competition/" class="group block p-4 md:p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
+            <div class="flex flex-col items-start gap-3 md:flex-row md:items-center md:gap-4 md:mb-3">
                 <div class="flex-shrink-0 p-2 bg-blue-900/30 rounded-lg text-blue-400 group-hover:text-white group-hover:bg-blue-600 transition-colors">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17a5 5 0 006 0m-9-4H4a2 2 0 01-2-2V8a2 2 0 012-2h2m12 7h2a2 2 0 002-2V8a2 2 0 00-2-2h-2m-10 0V4a1 1 0 011-1h6a1 1 0 011 1v2m-8 0h8m-8 0v5a4 4 0 004 4 4 4 0 004-4V5"></path></svg>
                 </div>
                 <div class="min-w-0">
-                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
+                    <h3 class="text-base md:text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
                         Competition Mentoring</h3>
-                    <p class="mt-1 text-xs tracking-wide text-gray-500 group-hover:text-gray-400 transition-colors"><span class="font-semibold text-blue-300">1</span> competition</p>
+                    <p class="mt-1 text-xs tracking-wide text-gray-400 group-hover:text-gray-300 transition-colors"><span class="font-semibold text-blue-300">1</span> competition</p>
                 </div>
             </div>
 
-            <p class="text-gray-400 text-sm leading-relaxed">Supervising student teams in competitions such as PKM and similar contests.</p>
+            <p class="hidden md:block text-gray-400 text-sm leading-relaxed">Supervising student teams in competitions such as PKM and similar contests.</p>
         </a>
-        <a href="/en/publications/" class="group block p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
-            <div class="flex items-center gap-4 mb-3">
+        <a href="/en/publications/" class="group block p-4 md:p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
+            <div class="flex flex-col items-start gap-3 md:flex-row md:items-center md:gap-4 md:mb-3">
                 <div class="flex-shrink-0 p-2 bg-blue-900/30 rounded-lg text-blue-400 group-hover:text-white group-hover:bg-blue-600 transition-colors">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
                 </div>
                 <div class="min-w-0">
-                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
+                    <h3 class="text-base md:text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
                         Publications</h3>
-                    <p class="mt-1 text-xs tracking-wide text-gray-500 group-hover:text-gray-400 transition-colors"><span class="font-semibold text-blue-300">9</span> publications</p>
+                    <p class="mt-1 text-xs tracking-wide text-gray-400 group-hover:text-gray-300 transition-colors"><span class="font-semibold text-blue-300">9</span> publications</p>
                 </div>
             </div>
 
-            <p class="text-gray-400 text-sm leading-relaxed">Scientific articles published in journals and conferences.</p>
+            <p class="hidden md:block text-gray-400 text-sm leading-relaxed">Scientific articles published in journals and conferences.</p>
         </a>
-        <a href="/en/books/" class="group block p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
-            <div class="flex items-center gap-4 mb-3">
+        <a href="/en/books/" class="group block p-4 md:p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
+            <div class="flex flex-col items-start gap-3 md:flex-row md:items-center md:gap-4 md:mb-3">
                 <div class="flex-shrink-0 p-2 bg-blue-900/30 rounded-lg text-blue-400 group-hover:text-white group-hover:bg-blue-600 transition-colors">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
                 </div>
                 <div class="min-w-0">
-                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
+                    <h3 class="text-base md:text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
                         Books</h3>
-                    <p class="mt-1 text-xs tracking-wide text-gray-500 group-hover:text-gray-400 transition-colors"><span class="font-semibold text-blue-300">2</span> books</p>
+                    <p class="mt-1 text-xs tracking-wide text-gray-400 group-hover:text-gray-300 transition-colors"><span class="font-semibold text-blue-300">2</span> books</p>
                 </div>
             </div>
 
-            <p class="text-gray-400 text-sm leading-relaxed">Books and book chapters written within my field of expertise.</p>
+            <p class="hidden md:block text-gray-400 text-sm leading-relaxed">Books and book chapters written within my field of expertise.</p>
         </a>
-        <a href="/en/intellectual-property/" class="group block p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
-            <div class="flex items-center gap-4 mb-3">
+        <a href="/en/intellectual-property/" class="group block p-4 md:p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
+            <div class="flex flex-col items-start gap-3 md:flex-row md:items-center md:gap-4 md:mb-3">
                 <div class="flex-shrink-0 p-2 bg-blue-900/30 rounded-lg text-blue-400 group-hover:text-white group-hover:bg-blue-600 transition-colors">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
                 </div>
                 <div class="min-w-0">
-                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
+                    <h3 class="text-base md:text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
                         Intellectual Property Rights</h3>
-                    <p class="mt-1 text-xs tracking-wide text-gray-500 group-hover:text-gray-400 transition-colors"><span class="font-semibold text-blue-300">3</span> IP rights</p>
+                    <p class="mt-1 text-xs tracking-wide text-gray-400 group-hover:text-gray-300 transition-colors"><span class="font-semibold text-blue-300">3</span> IP rights</p>
                 </div>
             </div>
 
-            <p class="text-gray-400 text-sm leading-relaxed">Legal protection for personal and collaborative creations.</p>
+            <p class="hidden md:block text-gray-400 text-sm leading-relaxed">Legal protection for personal and collaborative creations.</p>
         </a>
-        <a href="/en/talks/" class="group block p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
-            <div class="flex items-center gap-4 mb-3">
+        <a href="/en/talks/" class="group block p-4 md:p-6 bg-gray-800 border border-gray-700 rounded-lg hover:bg-gray-700 hover:border-blue-500 transition-all duration-300">
+            <div class="flex flex-col items-start gap-3 md:flex-row md:items-center md:gap-4 md:mb-3">
                 <div class="flex-shrink-0 p-2 bg-blue-900/30 rounded-lg text-blue-400 group-hover:text-white group-hover:bg-blue-600 transition-colors">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"></path></svg>
                 </div>
                 <div class="min-w-0">
-                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
+                    <h3 class="text-base md:text-xl font-bold text-white group-hover:text-blue-400 transition-colors leading-tight">
                         Talks</h3>
-                    <p class="mt-1 text-xs tracking-wide text-gray-500 group-hover:text-gray-400 transition-colors"><span class="font-semibold text-blue-300">3</span> talks</p>
+                    <p class="mt-1 text-xs tracking-wide text-gray-400 group-hover:text-gray-300 transition-colors"><span class="font-semibold text-blue-300">3</span> talks</p>
                 </div>
             </div>
 
-            <p class="text-gray-400 text-sm leading-relaxed">Sharing insights and experiences as a speaker at seminars and workshops.</p>
+            <p class="hidden md:block text-gray-400 text-sm leading-relaxed">Sharing insights and experiences as a speaker at seminars and workshops.</p>
         </a></div>
             </div>
         </section>
@@ -349,7 +346,7 @@
             <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 text-left">
                 <h2 class="text-3xl font-bold mb-10" data-i18n="sections.featuredProjects">Featured Projects</h2>
                 <div id="proyek-terbaru" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="bg-gray-800 border border-gray-700 rounded-2xl shadow-lg text-left h-full flex flex-col overflow-hidden hover:border-gray-500 hover:shadow-2xl hover:shadow-black/40 transition-all duration-300 group">
+        <div class="bg-gray-800 border border-gray-700 rounded-lg shadow-lg text-left h-full flex flex-col overflow-hidden hover:border-gray-500 hover:shadow-2xl hover:shadow-black/40 transition-all duration-300 group">
             
             <div class="relative aspect-video overflow-hidden bg-gray-900">
                 <img src="/assets/img/projects/extra.webp" alt="Extra" width="800" height="450" loading="lazy" class="w-full h-full object-cover">
@@ -365,11 +362,11 @@
                 </p>
 
                 <div class="mt-6">
-                    <div class="flex items-center gap-2"><a href="https://extra.fandipres.my.id" target="_blank" title="Website" aria-label="Website" class="flex items-center justify-center w-8 h-8 text-gray-500 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg></a><a href="" target="_blank" title="Android" aria-label="Android" class="flex items-center justify-center w-8 h-8 text-gray-500 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0004.5511-.4482.9997-.9993.9997zm-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997zm11.4045-6.02l1.9973-3.4592c.0416-.073.0135-.1647-.0584-.2071-.0723-.0416-.1655-.0135-.2071.0588l-2.0289 3.513c-1.5833-.7221-3.4116-1.125-5.3853-1.125s-3.8016.4029-5.3853 1.125l-2.0289-3.513c-.0416-.0723-.1352-.1004-.2071-.0588-.0723.042-.1004.1341-.0584.2071l1.9973 3.4592C2.6889 11.1627.3429 14.8692 0 19.3146h24c-.3429-4.4454-2.6889-8.1519-6.523-9.9932z"></path></svg></a></div>
+                    <div class="flex items-center gap-2"><a href="https://extra.fandipres.my.id" target="_blank" title="Website" aria-label="Website" class="flex items-center justify-center w-8 h-8 text-gray-400 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg></a></div>
                 </div>
             </div>
         </div>
-        <div class="bg-gray-800 border border-gray-700 rounded-2xl shadow-lg text-left h-full flex flex-col overflow-hidden hover:border-gray-500 hover:shadow-2xl hover:shadow-black/40 transition-all duration-300 group">
+        <div class="bg-gray-800 border border-gray-700 rounded-lg shadow-lg text-left h-full flex flex-col overflow-hidden hover:border-gray-500 hover:shadow-2xl hover:shadow-black/40 transition-all duration-300 group">
             
             <div class="relative aspect-video overflow-hidden bg-gray-900">
                 <img src="/assets/img/projects/jurnalpedia.webp" alt="Jurnalpedia" width="800" height="450" loading="lazy" class="w-full h-full object-cover">
@@ -385,11 +382,11 @@
                 </p>
 
                 <div class="mt-6">
-                    <div class="flex items-center gap-2"><a href="https://www.jurnalpedia.my.id" target="_blank" title="Website" aria-label="Website" class="flex items-center justify-center w-8 h-8 text-gray-500 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg></a><a href="https://play.google.com/store/apps/details?id=com.jurnalpedia.app" target="_blank" title="Android" aria-label="Android" class="flex items-center justify-center w-8 h-8 text-gray-500 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0004.5511-.4482.9997-.9993.9997zm-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997zm11.4045-6.02l1.9973-3.4592c.0416-.073.0135-.1647-.0584-.2071-.0723-.0416-.1655-.0135-.2071.0588l-2.0289 3.513c-1.5833-.7221-3.4116-1.125-5.3853-1.125s-3.8016.4029-5.3853 1.125l-2.0289-3.513c-.0416-.0723-.1352-.1004-.2071-.0588-.0723.042-.1004.1341-.0584.2071l1.9973 3.4592C2.6889 11.1627.3429 14.8692 0 19.3146h24c-.3429-4.4454-2.6889-8.1519-6.523-9.9932z"></path></svg></a><a href="https://www.facebook.com/jurnalpediaofc" target="_blank" title="Facebook" aria-label="Facebook" class="flex items-center justify-center w-8 h-8 text-gray-500 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"></path></svg></a><a href="https://www.instagram.com/jurnalpediaofc" target="_blank" title="Instagram" aria-label="Instagram" class="flex items-center justify-center w-8 h-8 text-gray-500 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg></a><a href="https://www.tiktok.com/@jurnalpediaofc" target="_blank" title="Tiktok" aria-label="Tiktok" class="flex items-center justify-center w-8 h-8 text-gray-500 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"></path></svg></a><a href="https://www.youtube.com/@jurnalpediaofc" target="_blank" title="YouTube" aria-label="YouTube" class="flex items-center justify-center w-8 h-8 text-gray-500 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg></a></div>
+                    <div class="flex items-center gap-2"><a href="https://www.jurnalpedia.my.id" target="_blank" title="Website" aria-label="Website" class="flex items-center justify-center w-8 h-8 text-gray-400 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg></a><a href="https://play.google.com/store/apps/details?id=com.jurnalpedia.app" target="_blank" title="Android" aria-label="Android" class="flex items-center justify-center w-8 h-8 text-gray-400 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0004.5511-.4482.9997-.9993.9997zm-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997zm11.4045-6.02l1.9973-3.4592c.0416-.073.0135-.1647-.0584-.2071-.0723-.0416-.1655-.0135-.2071.0588l-2.0289 3.513c-1.5833-.7221-3.4116-1.125-5.3853-1.125s-3.8016.4029-5.3853 1.125l-2.0289-3.513c-.0416-.0723-.1352-.1004-.2071-.0588-.0723.042-.1004.1341-.0584.2071l1.9973 3.4592C2.6889 11.1627.3429 14.8692 0 19.3146h24c-.3429-4.4454-2.6889-8.1519-6.523-9.9932z"></path></svg></a><a href="https://www.facebook.com/jurnalpediaofc" target="_blank" title="Facebook" aria-label="Facebook" class="flex items-center justify-center w-8 h-8 text-gray-400 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"></path></svg></a><a href="https://www.instagram.com/jurnalpediaofc" target="_blank" title="Instagram" aria-label="Instagram" class="flex items-center justify-center w-8 h-8 text-gray-400 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg></a><a href="https://www.tiktok.com/@jurnalpediaofc" target="_blank" title="Tiktok" aria-label="Tiktok" class="flex items-center justify-center w-8 h-8 text-gray-400 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"></path></svg></a><a href="https://www.youtube.com/@jurnalpediaofc" target="_blank" title="YouTube" aria-label="YouTube" class="flex items-center justify-center w-8 h-8 text-gray-400 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg></a></div>
                 </div>
             </div>
         </div>
-        <div class="bg-gray-800 border border-gray-700 rounded-2xl shadow-lg text-left h-full flex flex-col overflow-hidden hover:border-gray-500 hover:shadow-2xl hover:shadow-black/40 transition-all duration-300 group">
+        <div class="bg-gray-800 border border-gray-700 rounded-lg shadow-lg text-left h-full flex flex-col overflow-hidden hover:border-gray-500 hover:shadow-2xl hover:shadow-black/40 transition-all duration-300 group">
             
             <div class="relative aspect-video overflow-hidden bg-gray-900">
                 <img src="/assets/img/projects/sekampung.webp" alt="Sekampung" width="800" height="450" loading="lazy" class="w-full h-full object-cover">
@@ -405,11 +402,11 @@
                 </p>
 
                 <div class="mt-6">
-                    <div class="flex items-center gap-2"><a href="https://fandipres.github.io/sekampung-bio/" target="_blank" title="Website" aria-label="Website" class="flex items-center justify-center w-8 h-8 text-gray-500 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg></a></div>
+                    <div class="flex items-center gap-2"><a href="https://fandipres.github.io/sekampung-bio/" target="_blank" title="Website" aria-label="Website" class="flex items-center justify-center w-8 h-8 text-gray-400 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg></a></div>
                 </div>
             </div>
         </div>
-        <div class="bg-gray-800 border border-gray-700 rounded-2xl shadow-lg text-left h-full flex flex-col overflow-hidden hover:border-gray-500 hover:shadow-2xl hover:shadow-black/40 transition-all duration-300 group">
+        <div class="bg-gray-800 border border-gray-700 rounded-lg shadow-lg text-left h-full flex flex-col overflow-hidden hover:border-gray-500 hover:shadow-2xl hover:shadow-black/40 transition-all duration-300 group">
             
             <div class="relative aspect-video overflow-hidden bg-gray-900">
                 <img src="/assets/img/projects/simprodi.webp" alt="SIMPRODI" width="800" height="450" loading="lazy" class="w-full h-full object-cover">
@@ -425,7 +422,7 @@
                 </p>
 
                 <div class="mt-6">
-                    <div class="flex items-center gap-2"><a href="https://simprodi.fandipres.my.id/" target="_blank" title="Website" aria-label="Website" class="flex items-center justify-center w-8 h-8 text-gray-500 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg></a><a href="https://github.com/fandipres/simprodi-public" target="_blank" title="GitHub" aria-label="GitHub" class="flex items-center justify-center w-8 h-8 text-gray-500 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg></a></div>
+                    <div class="flex items-center gap-2"><a href="https://simprodi.fandipres.my.id/" target="_blank" title="Website" aria-label="Website" class="flex items-center justify-center w-8 h-8 text-gray-400 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg></a><a href="https://github.com/fandipres/simprodi-public" target="_blank" title="GitHub" aria-label="GitHub" class="flex items-center justify-center w-8 h-8 text-gray-400 hover:text-white transition-colors duration-300"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg></a></div>
                 </div>
             </div>
         </div></div>
@@ -438,7 +435,7 @@
             <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 text-left">
                 <div>
                     <h2 class="text-3xl font-bold" data-i18n="sections.contact.title">Let's Connect</h2>
-                    <p class="mt-2 text-gray-400" data-i18n="sections.contact.description">If you have any questions or would like to collaborate, please do not hesitate to contact me.</p>
+                    <p class="mt-2 text-gray-400" data-i18n="sections.contact.description">I am open to research collaboration, speaking invitations, and student supervision. Feel free to get in touch.</p>
                 </div>
                 <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
                     <div>
@@ -458,7 +455,7 @@
         </section>
     </main>
     <footer class="bg-gray-900 text-white text-center py-6 fade-in-section"><p>Copyright © <span id="year"></span> - Fandi Presly Simamora</p></footer>
-    <button id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-8 right-8 bg-blue-600 text-white p-3 rounded-full shadow-lg translate-y-20 opacity-0 transition-all duration-300 hover:bg-blue-700 z-40">
+    <button id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-8 right-8 bg-blue-600 text-white p-3 rounded-full shadow-lg translate-y-20 opacity-0 transition-all duration-300 hover:bg-blue-700 z-40" aria-label="Back to top">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
         </svg>
