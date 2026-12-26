@@ -1,5 +1,19 @@
 const publications = [
     {
+        id: "absa-lda-svm-2026",
+        year: "2026",
+        title: { id: "Aspect-Based Sentiment Analysis of Parliamentary Protests Using Latent Dirichlet Allocation and Support Vector Machine", en: "" },
+        subtitle: { id: "Building of Informatics, Technology and Science", en: "" },
+        rank: { id: "Sinta 3", en: "" },
+        category: { id: "Penelitian Mandiri", en: "Independent Research" },
+        team: ["Fandi Presly Simamora", "Juliana Damayanti Manurung"],
+        description: { id: "", en: "" },
+        assets: {
+            article: "https://ejurnal.seminar-id.com/index.php/bits/article/view/9367",
+            doi: "https://doi.org/10.47065/bits.v8i3.9367"
+        }
+    },
+    {
         id: "lda-bertopic-fiscal-policy-2026",
         year: "2026",
         type: "conference",

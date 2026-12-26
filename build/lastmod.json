@@ -1,10 +1,10 @@
 {
   "index.html": {
-    "hash": "6f9fe27e12b24e087125ddfaecad73c413f14847c44ae73ff318f68b053e8b2a",
+    "hash": "0864226e854d8048ef23c627e20525e6c4f341ecb1bd447336360937d7ac0126",
     "lastmod": "2026-12-26"
   },
   "en/index.html": {
-    "hash": "ed0b36a17c2efce222b0d81f67584d7775435d5760049f04c120eea2dd36fb43",
+    "hash": "8c43ebdee6b00eb554eafaddfbf34d1e3dad05b5a00018272a99f936b0b9727a",
     "lastmod": "2026-12-26"
   },
   "experience/index.html": {
@@ -48,12 +48,12 @@
     "lastmod": "2026-12-26"
   },
   "publications/index.html": {
-    "hash": "5869e47fe0b7b93e7aa9063aeb908427cccbcbf3a74c5394581aa7a59dc3a8b6",
-    "lastmod": "2026-12-24"
+    "hash": "bfdcd01bd68fdda596264b005b2ec8f21c1e4eacbd2088846edfaf617b6787cc",
+    "lastmod": "2026-12-26"
   },
   "en/publications/index.html": {
-    "hash": "225ba2d1c0afeaafb1a8f1de14b4af8b2ea1659f3c4f63d3166f3716b676246e",
-    "lastmod": "2026-12-24"
+    "hash": "b8b11f9f666eaaedfda3205b7cf475b4b94c5241b59384843e7aaab20bd1005a",
+    "lastmod": "2026-12-26"
   },
   "books/index.html": {
     "hash": "c76dd6e2e0d5c66d75ad50a5074b7d3b788d7daf7a423e6fe462b87fb966afe8",
@@ -104,11 +104,11 @@
     "lastmod": "2026-12-24"
   },
   "cv/index.html": {
-    "hash": "0f09718f32b95f8fe05274b69f010aa2f3e793926be3706bf2427eef315a9d76",
+    "hash": "b4d9f1be30719eb47d5db898969d259ad91cb7f88be9871675bb8c3b9ef7f18d",
     "lastmod": "2026-12-26"
   },
   "en/cv/index.html": {
-    "hash": "8c5086a21ece0752eb055728d4bbabfe5ce32c96c9b605755d89e6742730267c",
+    "hash": "128573eba8e0273aed3f5f04fb74ccfec0a3a09d8fc2c0ac3675566ca13ee3f4",
     "lastmod": "2026-12-26"
   }
 }
