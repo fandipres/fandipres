@@ -48,3 +48,8 @@
     html { scroll-behavior: auto !important; }
     .fade-in-section { opacity: 1; transform: none; transition: none; }
 }
+
+/* Ruang untuk tombol kembali ke atas, supaya tidak menutupi nama di HP. */
+@media (max-width: 767px) {
+    footer.text-center { padding-bottom: 6rem; }
+}
