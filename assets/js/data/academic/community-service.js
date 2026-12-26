@@ -8,7 +8,8 @@ const communityService = [
         description: { id: "", en: "" },
         assets: {
             documentation: "https://mikroskilacid-my.sharepoint.com/:f:/g/personal/fandi_simamora_mikroskil_ac_id/IgCoZfgljCLISIdeSnqk3fajAbFHPS3KTPCFZKNOGXKGAH4?e=hItXDd",
-            slides: "https://mikroskilacid-my.sharepoint.com/:f:/g/personal/fandi_simamora_mikroskil_ac_id/IgB7KC_95uP0Q433nUbA7yJSAcYCkOqDqI6Q5e-1tXbJqMM?e=Jjd4OG"
+            slides: "https://mikroskilacid-my.sharepoint.com/:f:/g/personal/fandi_simamora_mikroskil_ac_id/IgB7KC_95uP0Q433nUbA7yJSAcYCkOqDqI6Q5e-1tXbJqMM?e=Jjd4OG",
+            code: "https://github.com/fandipres/pkm-smk-multi-karya"
         }
     },
     {

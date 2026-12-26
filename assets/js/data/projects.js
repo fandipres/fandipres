@@ -41,6 +41,16 @@ const projects = [
         tags: ["Blog", "Content"]
     },
     {
+        title: "Jadi Pengabdi",
+        description: {
+            short: { id: "Aplikasi web untuk latihan simulasi SKD CPNS: TWK, TIU, dan TKP.", en: "A web app for practicing the Indonesian civil service test (SKD CPNS)." },
+            long: { id: "Jadi Pengabdi menyediakan empat paket latihan berisi 110 soal dengan waktu 100 menit dan simulasi acak. Jawaban tersimpan otomatis, lalu hasilnya dilengkapi pembahasan, riwayat, peringkat, dan penanda passing grade. Akun dibuat oleh pengelola.", en: "Jadi Pengabdi offers four practice packages of 110 questions in 100 minutes, plus a random simulation. Answers are saved automatically, and results come with explanations, history, a leaderboard, and passing grade markers. Accounts are created by the administrator." }
+        },
+        links: [{ url: "https://jadi-pengabdi.fandipres.my.id/", label: "Website" }, { url: "https://github.com/fandipres/jadi-pengabdi", label: "GitHub" }],
+        image: "/assets/img/projects/jadi-pengabdi.webp",
+        tags: ["Web"]
+    },
+    {
         id: 2,
         title: "Jurnalpedia",
         description: {
@@ -82,13 +92,33 @@ const projects = [
         tags: ["Web"]
     },
     {
+        title: "Nxt.",
+        description: {
+            short: { id: "Aplikasi web untuk kegiatan kelas: acak nama, battle tim, kuis, dan peringkat.", en: "A classroom web app for random name picking, team battles, quizzes, and leaderboards." },
+            long: { id: "Nxt. membantu dosen menjalankan kegiatan di kelas lewat proyektor: mengacak nama secara adil, mengadakan battle tim dan kuis, serta mencatat poin partisipasi. Mahasiswa melihat poin, tim, dan peringkatnya dari HP.", en: "Nxt. helps lecturers run classroom activities on the projector: picking names fairly, holding team battles and quizzes, and recording participation points. Students can see their points, team, and rank on their phones." }
+        },
+        links: [{ url: "https://nxt.fandipres.my.id/", label: "Website" }, { url: "https://github.com/fandipres/nxt", label: "GitHub" }],
+        image: "/assets/img/projects/nxt.webp",
+        tags: ["Web"]
+    },
+    {
+        title: "Piara",
+        description: {
+            short: { id: "Aplikasi catatan perawatan hewan peliharaan dengan hewan virtual.", en: "A pet care log app with a virtual pet." },
+            long: { id: "Piara mencatat perawatan rutin seperti mandi dan vaksin, memperkirakan kapan pakan akan habis, dan menampilkan semuanya lewat suasana hati hewan virtual. Catatan tersimpan di HP dan bisa dipakai tanpa akun.", en: "Piara logs recurring care such as baths and vaccines, estimates when the food will run out, and reflects it all in your virtual pet's mood. Records stay on your phone, and no account is needed." }
+        },
+        links: [{ url: "https://piara.fandipres.my.id/", label: "Website" }],
+        image: "/assets/img/projects/piara.webp",
+        tags: ["Android"]
+    },
+    {
         id: 3,
         title: "Sekampung",
         description: {
             short: { id: "Aplikasi kekerabatan dan budaya suku untuk mempelajari marga, tarombo, dan partuturan, dimulai dari Batak Toba.", en: "A kinship and cultural heritage app for learning clan names, family trees, and kinship terms, starting with Batak Toba." },
             long: { id: "Sekampung membantu mengenali marga, menyusun tarombo, mencari panggilan yang tepat untuk setiap kerabat (partuturan), dan memeriksa hubungan dua marga menurut adat. Berjalan tanpa internet dan tanpa akun, data keluarga tetap di HP, dan dimulai dari modul Batak Toba.", en: "Sekampung helps you explore clan names, build a family tree (tarombo), find the right kinship term for every relative (partuturan), and check the relationship between two clans according to custom. It works offline with no account, keeps family data on your phone, and starts with the Batak Toba module." }
         },
-        links: [{ url: "https://fandipres.github.io/sekampung-bio/", label: "Website" }],
+        links: [{ url: "https://sekampung.fandipres.my.id/", label: "Website" }],
         image: "/assets/img/projects/sekampung.webp",
         tags: ["Android"]
     },
@@ -99,7 +129,7 @@ const projects = [
             short: { id: "Portal akademik berbasis Google Apps Script untuk capaian dan showcase mahasiswa.", en: "An academic portal built on Google Apps Script for student achievements and showcases." },
             long: { id: "SIMPRODI merangkum capaian dan showcase mahasiswa, tes peminatan, serta rekap BA program studi dalam satu portal akademik berbasis Google Apps Script.", en: "SIMPRODI brings together student achievements, project showcases, interest tests, and BA recap data into a single academic portal built on Google Apps Script." }
         },
-        links: [{ url: "https://simprodi.fandipres.my.id/", label: "Website" }, { url: "https://github.com/fandipres/simprodi-public", label: "GitHub" }],
+        links: [{ url: "https://simprodi.fandipres.my.id/", label: "Website" }, { url: "https://github.com/fandipres/simprodi", label: "GitHub" }],
         image: "/assets/img/projects/simprodi.webp",
         tags: ["Web"]
     },
@@ -112,6 +142,16 @@ const projects = [
         links: [{ url: "https://fandipres.github.io/special-day", label: "Website" }, { url: "https://github.com/fandipres/special-day", label: "GitHub" }],
         image: "/assets/img/projects/special-day.webp",
         tags: ["Web"]
+    },
+    {
+        title: "Tatahari",
+        description: {
+            short: { id: "Aplikasi daftar tugas harian per tanggal dengan pengingat.", en: "A daily task app that organizes tasks by date, with reminders." },
+            long: { id: "Tatahari menyusun tugas per tanggal, memindahkan tugas yang belum selesai ke hari lain, dan mengingatkan tanpa internet. Tugas bisa dibuat berulang, dan semuanya tersimpan di HP tanpa akun.", en: "Tatahari organizes tasks by date, moves unfinished ones to another day, and sends reminders without internet. Tasks can repeat, and everything is stored on your phone with no account." }
+        },
+        links: [{ url: "https://tatahari.fandipres.my.id/", label: "Website" }],
+        image: "/assets/img/projects/tatahari.webp",
+        tags: ["Android"]
     },
     {
         title: "To-Do List",

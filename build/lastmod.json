@@ -1,11 +1,11 @@
 {
   "index.html": {
-    "hash": "3bc6b41b80b78f5cc0a26b7c95cebae9de0585eb665ff7357e068d3809b503f7",
-    "lastmod": "2026-12-24"
+    "hash": "6f9fe27e12b24e087125ddfaecad73c413f14847c44ae73ff318f68b053e8b2a",
+    "lastmod": "2026-12-26"
   },
   "en/index.html": {
-    "hash": "fadb20f125eb654af3d6096666e5e27967ac171b625e37d5597faa346ad98827",
-    "lastmod": "2026-12-24"
+    "hash": "ed0b36a17c2efce222b0d81f67584d7775435d5760049f04c120eea2dd36fb43",
+    "lastmod": "2026-12-26"
   },
   "experience/index.html": {
     "hash": "baddabd7d16db08aed9e91ea58c21fa1f9702ad508f693eeb9027f96f8d2cdfd",
@@ -40,12 +40,12 @@
     "lastmod": "2026-12-24"
   },
   "community-service/index.html": {
-    "hash": "b55c95548dde703a749b877600f59a47d3abb7c17891bb150fe2ecb6f42f1fec",
-    "lastmod": "2026-12-24"
+    "hash": "2e146a2485959385763ca55074fb4a2a58e5d5c639fb8fd75d898d2860807e79",
+    "lastmod": "2026-12-26"
   },
   "en/community-service/index.html": {
-    "hash": "4f6782885eb92a0113238bdebabe2885aff4e85a30fdcac4b791b80393fb1899",
-    "lastmod": "2026-12-24"
+    "hash": "e6400fee74883019a2bd2c795f8b006112e95f769f03bb56343add416f875c0c",
+    "lastmod": "2026-12-26"
   },
   "publications/index.html": {
     "hash": "5869e47fe0b7b93e7aa9063aeb908427cccbcbf3a74c5394581aa7a59dc3a8b6",
@@ -80,12 +80,12 @@
     "lastmod": "2026-12-24"
   },
   "projects/index.html": {
-    "hash": "df07136ee3769166aa99a5371c5540a2b6acf420853c798c899444d868660d60",
-    "lastmod": "2026-12-24"
+    "hash": "78caa6aa2e30bcb9828c4ce28cd138dd549263d9070daae8582bf07dc3208df1",
+    "lastmod": "2026-12-26"
   },
   "en/projects/index.html": {
-    "hash": "0c25f9b2ac87c736882d25136925a2c4b54b7d0f209e06961ac24790af405ec2",
-    "lastmod": "2026-12-24"
+    "hash": "1ce801b00e44a77f61883b56c86a3b1230f46ae172f06aa3ac6e805d525721ab",
+    "lastmod": "2026-12-26"
   },
   "thesis/index.html": {
     "hash": "d712f8c2ba316a55f251ba4fd09d6ff9652fdd06f1da1984ae616fdf3b6db673",
@@ -104,11 +104,11 @@
     "lastmod": "2026-12-24"
   },
   "cv/index.html": {
-    "hash": "33946385a05236eb0c8c709051d3c84bf9e3d40fe0d91161e43bb3d3812f84da",
-    "lastmod": "2026-12-24"
+    "hash": "0f09718f32b95f8fe05274b69f010aa2f3e793926be3706bf2427eef315a9d76",
+    "lastmod": "2026-12-26"
   },
   "en/cv/index.html": {
-    "hash": "6ab363c77b28851f670a6722a060ccc46eadde5a7ecc2f9630cef61dbce66203",
-    "lastmod": "2026-12-24"
+    "hash": "8c5086a21ece0752eb055728d4bbabfe5ce32c96c9b605755d89e6742730267c",
+    "lastmod": "2026-12-26"
   }
 }

@@ -102,6 +102,7 @@ const siteTranslations = {
     asset: {
         article: { id: "Artikel", en: "Article" },
         book: { id: "Buku", en: "Book" },
+        code: { id: "Kode", en: "Code" },
         dataset: { id: "Dataset", en: "Dataset" },
         documentation: { id: "Dokumentasi", en: "Documentation" },
         doi: { id: "DOI", en: "DOI" },
