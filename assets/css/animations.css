@@ -33,7 +33,8 @@
 }
 .studio .subjudul { color: transparent; }
 .studio .subjudul::after { opacity: 1; }
-@media (max-width: 767px) { .subjudul::after { font-size: min(.85em, 3.5vw); } }
+/* di HP kedua teks memakai ukuran yang sama, yaitu ukuran terbesar yang memuat kalimat terpanjang dalam satu baris */
+@media (max-width: 767px) { .subjudul { font-size: min(1.25rem, 4.4vw); } }
 /* foto berbalik menjadi logo Presly Studio */
 .foto { position: relative; transform-style: preserve-3d; transition: transform .6s ease; }
 .foto img { backface-visibility: hidden; }
